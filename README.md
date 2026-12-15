@@ -61,7 +61,7 @@ Names and loan amounts are covered on the screens. [See all nine projects](https
 
 ## Some numbers behind the work
 
-| | |
+| Result | What it is |
 |:--|:--|
 | **600M+** | ERP records a month moved from MySQL to SQL Server with Talend, at PRAN-RFL Group |
 | **27,000+** | sales calls read in every 15-day window |
@@ -77,7 +77,7 @@ Names and loan amounts are covered on the screens. [See all nine projects](https
 
 ## Tools
 
-| | |
+| Area | What I use |
 |:--|:--|
 | **Databases** | MySQL 8, SQL Server, window functions, execution plans |
 | **BI** | Power BI, DAX, Power Query, SSAS Tabular, Metabase |
