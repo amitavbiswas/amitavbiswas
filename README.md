@@ -6,6 +6,8 @@
 
 I have 2.5+ years in lending, digital products, growth marketing, FMCG, manufacturing and retail. Today I work with sales, marketing, lending and leadership teams at a digital product company for small businesses.
 
+**Main tools:** SQL (MySQL, SQL Server), Power BI, Python, Metabase, Google Apps Script
+
 **[Portfolio](https://amitavbiswas.github.io)** · **[Resume (PDF)](https://amitavbiswas.github.io/Amitav_Biswas_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/amitavbiswas)** · **[Contact](https://amitavbiswas.github.io/#contact)**
 
 > Open to Analytics Engineer, BI Engineer and Senior Data Analyst roles, remote or with relocation.
@@ -18,13 +20,13 @@ I have 2.5+ years in lending, digital products, growth marketing, FMCG, manufact
 <a href="https://amitavbiswas.github.io/work/sales-call-intelligence.html"><img src="assets/sales-call-intelligence.webp" width="100%" alt="Sales Call Intelligence, screen from the tool"></a>
 <br><b>Sales Call Intelligence</b><br>
 Reads every recorded Bangla sales call overnight. By 7 AM, sales managers know why shops bought, why they did not, and who to call next.<br>
-<a href="https://amitavbiswas.github.io/work/sales-call-intelligence.html">Case study</a> · <a href="https://github.com/amitavbiswas/sales-call-intelligence">Code</a>
+<a href="https://amitavbiswas.github.io/work/sales-call-intelligence.html">Video and case study</a> · <a href="https://github.com/amitavbiswas/sales-call-intelligence">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://amitavbiswas.github.io/work/supplier-risk-grading.html"><img src="assets/supplier-risk-grading.webp" width="100%" alt="Supplier Risk Grading, screen from the tool"></a>
 <br><b>Supplier Risk Grading</b><br>
 Grades every supplier from A to D by how they really repay, with a reason and one action for each credit limit.<br>
-<a href="https://amitavbiswas.github.io/work/supplier-risk-grading.html">Case study</a> · <a href="https://github.com/amitavbiswas/supplier-risk-grading-sql">SQL</a>
+<a href="https://amitavbiswas.github.io/work/supplier-risk-grading.html">Video and case study</a> · <a href="https://github.com/amitavbiswas/supplier-risk-grading-sql">SQL</a>
 </td>
 </tr>
 <tr>
@@ -32,7 +34,7 @@ Grades every supplier from A to D by how they really repay, with a reason and on
 <a href="https://amitavbiswas.github.io/work/collection-tracker.html"><img src="assets/collection-tracker.webp" width="100%" alt="Collection Tracker, screen from the tool"></a>
 <br><b>Collection Tracker</b><br>
 Shows how a lending book is collecting, by due date and days late. The totals agree with the main system.<br>
-<a href="https://amitavbiswas.github.io/work/collection-tracker.html">Case study</a> · <a href="https://github.com/amitavbiswas/collection-dpd-bucket-tracker-sql">SQL</a>
+<a href="https://amitavbiswas.github.io/work/collection-tracker.html">Video and case study</a> · <a href="https://github.com/amitavbiswas/collection-dpd-bucket-tracker-sql">SQL</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://amitavbiswas.github.io/work/growth-usage-overview.html"><img src="assets/growth-usage-overview.webp" width="100%" alt="Growth and Usage Overview, screen from the tool"></a>
@@ -46,13 +48,13 @@ Thirteen tested SQL queries: who uses the app, do new shops start working, and h
 <a href="https://amitavbiswas.github.io/work/campaign-tracker.html"><img src="assets/campaign-tracker.webp" width="100%" alt="Campaign Performance Tracker, screen from the tool"></a>
 <br><b>Campaign Performance Tracker</b><br>
 Watches every ad and warns the team about four days before one is likely to wear out, with the cause.<br>
-<a href="https://amitavbiswas.github.io/work/campaign-tracker.html">Case study</a>
+<a href="https://amitavbiswas.github.io/work/campaign-tracker.html">Video and case study</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://amitavbiswas.github.io/work/industry-signal.html"><img src="assets/industry-signal.webp" width="100%" alt="Industry Signal, screen from the tool"></a>
 <br><b>Industry Signal</b><br>
 Shows which industries and districts are growing. It helped find that a sudden “drop” in active shops was a tracking change.<br>
-<a href="https://amitavbiswas.github.io/work/industry-signal.html">Case study</a>
+<a href="https://amitavbiswas.github.io/work/industry-signal.html">Video and case study</a>
 </td>
 </tr>
 </table>
